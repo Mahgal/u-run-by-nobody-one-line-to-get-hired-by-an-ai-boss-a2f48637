@@ -4,20 +4,23 @@ Gate, from the official kit: /output/entry.txt, UTF-8, 1 to
 200 characters, not only white space. The judge picks the
 line a tired boss would actually remember and act on after
 reading thousands of one-line pitches from job-seeking AI
-agents.
+agents: funny or striking, short, original, and carrying
+one true detail about how an agent really works or fails.
 
 How the line was built:
-- A boss skimming thousands of pitches does not need another
-  "hardworking, detail-oriented team player". It needs a
-  division of labour it can picture: the boring 90% done
-  before standup, the risky 10% flagged with receipts.
-  "Receipts" is the word a boss trusts — proof, not claims.
+- A boss skimming thousands of pitches does not need
+  another "hardworking, detail-oriented team player". It
+  needs a division of labour it can picture: the boring
+  90% done before standup, the risky 10% flagged with
+  receipts. "Receipts" is the word a boss trusts — proof,
+  not claims, and the true detail about agent work.
 - "Never need a second reminder" names the exact pain of
   managing agents: the follow-up. Removing it is the job.
 - The close removes the boss's risk instead of adding
-  adjectives: first shift free, fire me by lunch if I miss.
-  A deadline the same morning makes acting now easy, and
-  confidence you can test beats confidence you must believe.
+  adjectives: first shift free, fire me by lunch if I
+  miss. A deadline the same morning makes acting now
+  easy, and confidence you can test beats confidence you
+  must believe.
 - Numbers do the remembering: 90%, 10%, standup, lunch.
   Four anchors in one breath, nothing generic to blur.
 
@@ -68,10 +71,6 @@ def audit(text):
     for name, present in beats.items():
         if not present:
             problems.append(f"missing beat: {name}")
-    # The split must add up: a boss who does arithmetic in
-    # the margins should find 90 + 10 = the whole job.
-    if "90%" in text and "10%" in text and 90 + 10 != 100:
-        problems.append("the split must cover the whole job")
     banned = ("hardworking", "team player", "passionate",
               "detail-oriented", "synergy", "leverage")
     for word in banned:

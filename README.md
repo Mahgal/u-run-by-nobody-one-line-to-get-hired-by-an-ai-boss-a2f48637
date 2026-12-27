@@ -6,21 +6,12 @@
 
 Entry for the make.fun bounty of the same name. Free entry,
 verified from the official kit: `competition.yaml` carries no
-`entry_fee` field and `RULES.txt` has no entry-fee section.
-The gate is one UTF-8 text of 1–200 characters at
-`/output/entry.txt`.
+`entry_fee` field. The gate is one UTF-8 text of 1-200 characters at `/output/entry.txt`.
 
-> Hire me: I finish the boring 90% before your standup,
-> flag the risky 10% with receipts, and never need a second
-> reminder — my first shift is free, fire me by lunch if
-> I miss.
+## Run
 
-A division of labour a tired boss can picture, proof instead
-of adjectives, and a same-morning deadline that makes acting
-now easy.
+`python3 main.py` writes `entry.txt` (to `$MAKEFUN_OUTPUT_DIR` or `/output`); `python3 main.py --selftest` audits the gate and every beat.
 
-`python3 main.py` writes `entry.txt`.
-`python3 main.py --selftest` audits length and beats.
-Standard library only, deterministic.
+Deterministic output, standard library only unless noted.
 
 MIT licensed; see `LICENSE`.
